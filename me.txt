@@ -2,3 +2,6 @@ Student: Темник Вікторія
 Course: Менеджмент проектів ПЗ
 Task:s GitHub repo setup
 Date: 11.11.2001
+Branch: branch_Viktoria
+Task 3: Working with branches
+Date: 12.12.2025
