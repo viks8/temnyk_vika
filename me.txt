@@ -1,3 +1,4 @@
 Student: Темник Вікторія
 Course: Менеджмент проектів ПЗ
 Task:s GitHub repo setup
+Date: 11.11.2001
